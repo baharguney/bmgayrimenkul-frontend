@@ -1,0 +1,1 @@
+# bmgayrimenkul-frontend
